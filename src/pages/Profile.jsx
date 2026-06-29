@@ -46,8 +46,8 @@ export default function Profile() {
       <Navbar onSearch={() => {}} />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-4xl w-full mx-auto px-4 py-12">
-        <div className="bg-white rounded-3xl border border-gray-100 shadow-2xl overflow-hidden p-8 space-y-8">
+      <main className="flex-1 max-w-4xl w-full mx-auto px-4 py-6 sm:py-12">
+        <div className="bg-white rounded-2xl sm:rounded-3xl border border-gray-100 shadow-2xl overflow-hidden p-4 sm:p-8 space-y-8">
           
           {/* Header Row */}
           <div className="flex flex-col sm:flex-row items-center sm:justify-between gap-4 border-b border-gray-100 pb-6 text-center sm:text-left">

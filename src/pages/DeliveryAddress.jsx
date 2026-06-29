@@ -69,33 +69,33 @@ export default function DeliveryAddress() {
 
       {/* Checkout Steps Progress Bar */}
       <div className="bg-white border-b border-gray-150 py-4 shadow-sm select-none">
-        <div className="max-w-xl mx-auto flex items-center justify-between px-6">
+        <div className="max-w-xl mx-auto flex items-center justify-between px-4 sm:px-6">
           <div className="flex flex-col items-center">
-            <span className="w-7 h-7 rounded-full bg-[#131921] text-[#FF9900] text-xs font-black flex items-center justify-center border-2 border-[#FF9900] shadow-md">
+            <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#131921] text-[#FF9900] text-[10px] sm:text-xs font-black flex items-center justify-center border-2 border-[#FF9900] shadow-md">
               1
             </span>
-            <span className="text-[10px] font-black text-gray-900 mt-1 uppercase">Address</span>
+            <span className="text-[9px] sm:text-[10px] font-black text-gray-900 mt-1 uppercase">Address</span>
           </div>
-          <div className="flex-1 h-0.5 bg-gray-200 mx-4"></div>
+          <div className="flex-1 h-0.5 bg-gray-200 mx-2 sm:mx-4"></div>
           <div className="flex flex-col items-center">
-            <span className="w-7 h-7 rounded-full bg-gray-100 text-gray-400 text-xs font-bold flex items-center justify-center border border-gray-200">
+            <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-gray-100 text-gray-400 text-[10px] sm:text-xs font-bold flex items-center justify-center border border-gray-200">
               2
             </span>
-            <span className="text-[10px] font-bold text-gray-400 mt-1 uppercase">Payment</span>
+            <span className="text-[9px] sm:text-[10px] font-bold text-gray-400 mt-1 uppercase">Payment</span>
           </div>
-          <div className="flex-1 h-0.5 bg-gray-200 mx-4"></div>
+          <div className="flex-1 h-0.5 bg-gray-200 mx-2 sm:mx-4"></div>
           <div className="flex flex-col items-center">
-            <span className="w-7 h-7 rounded-full bg-gray-100 text-gray-400 text-xs font-bold flex items-center justify-center border border-gray-200">
+            <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-gray-100 text-gray-400 text-[10px] sm:text-xs font-bold flex items-center justify-center border border-gray-200">
               3
             </span>
-            <span className="text-[10px] font-bold text-gray-400 mt-1 uppercase">Summary</span>
+            <span className="text-[9px] sm:text-[10px] font-bold text-gray-400 mt-1 uppercase">Summary</span>
           </div>
         </div>
       </div>
 
       {/* Main Container */}
-      <main className="flex-1 max-w-2xl w-full mx-auto px-4 py-8">
-        <div className="bg-white rounded-3xl border border-gray-100 shadow-xl overflow-hidden p-6 md:p-8 space-y-6">
+      <main className="flex-1 max-w-2xl w-full mx-auto px-4 py-6 sm:py-8">
+        <div className="bg-white rounded-2xl sm:rounded-3xl border border-gray-100 shadow-xl overflow-hidden p-4 sm:p-8 space-y-6">
           <div className="space-y-1">
             <h2 className="text-2xl font-black text-gray-900 tracking-tight">Delivery Address</h2>
             <p className="text-xs text-gray-400 font-medium">Please specify where we should ship your items</p>

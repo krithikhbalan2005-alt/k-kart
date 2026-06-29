@@ -13,7 +13,7 @@ export default function Splash() {
       .then((res) => {
         setLogoSrc(res.default);
       })
-      .catch((err) => {
+      .catch(() => {
         setLogoError(true);
         console.log('Logo image not found, using clean text branding');
       });

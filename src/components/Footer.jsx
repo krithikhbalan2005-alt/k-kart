@@ -58,13 +58,13 @@ export default function Footer() {
         </div>
 
         {/* Terms */}
-        <div className="flex items-center space-x-6 text-xs text-gray-500">
+        <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-gray-500 text-center">
           <a href="#conditions" className="hover:text-gray-300 transition">Conditions of Use</a>
           <a href="#privacy" className="hover:text-gray-300 transition">Privacy Notice</a>
           <a href="#interest" className="hover:text-gray-300 transition">Interest-Based Ads</a>
         </div>
 
-        <div className="text-xs text-gray-500">
+        <div className="text-xs text-gray-500 text-center">
           © 2026 K-Kart, Inc. or its affiliates. All rights reserved.
         </div>
       </div>

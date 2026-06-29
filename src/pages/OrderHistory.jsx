@@ -52,10 +52,10 @@ export default function OrderHistory() {
             {orders.map((order) => (
               <div 
                 key={order.orderId}
-                className="bg-white rounded-3xl border border-gray-100 shadow-xl overflow-hidden"
+                className="bg-white rounded-2xl sm:rounded-3xl border border-gray-100 shadow-xl overflow-hidden"
               >
                 {/* Card Header (Meta Info Summary) */}
-                <div className="bg-gray-50 border-b border-gray-100 p-6 grid grid-cols-2 md:grid-cols-4 gap-4 text-xs font-semibold text-gray-500 font-semibold">
+                <div className="bg-gray-50 border-b border-gray-100 p-4 sm:p-6 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 text-xs font-semibold text-gray-500">
                   <div>
                     <p className="uppercase text-[10px] tracking-wider text-gray-400">Order Placed</p>
                     <p className="text-gray-800 mt-1 font-sans">{order.orderDate}</p>
@@ -75,7 +75,7 @@ export default function OrderHistory() {
                 </div>
 
                 {/* Card Body (Items Details) */}
-                <div className="p-6 space-y-6">
+                <div className="p-4 sm:p-6 space-y-6">
                   {/* Status Indicator */}
                   <div className="flex items-center space-x-2 text-xs font-bold">
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>

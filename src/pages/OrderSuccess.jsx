@@ -15,9 +15,9 @@ export default function OrderSuccess() {
       <Navbar onSearch={() => {}} />
 
       {/* Main Success Container */}
-      <main className="flex-1 max-w-lg w-full mx-auto px-4 py-16 flex flex-col items-center justify-center">
+      <main className="flex-1 max-w-lg w-full mx-auto px-4 py-8 sm:py-16 flex flex-col items-center justify-center">
         {order ? (
-          <div className="bg-white rounded-3xl border border-gray-100 shadow-2xl p-8 text-center space-y-6 flex flex-col items-center w-full animate-fade-in">
+          <div className="bg-white rounded-2xl sm:rounded-3xl border border-gray-100 shadow-2xl p-4 sm:p-8 text-center space-y-6 flex flex-col items-center w-full animate-fade-in">
             
             {/* Animated Success Checkmark Ring */}
             <div className="w-20 h-20 bg-emerald-50 text-emerald-500 border border-emerald-100 rounded-full flex items-center justify-center text-4xl shadow-inner animate-pulse select-none">
@@ -65,7 +65,7 @@ export default function OrderSuccess() {
 
           </div>
         ) : (
-          <div className="bg-white rounded-3xl border border-gray-100 shadow-2xl p-8 text-center space-y-6 flex flex-col items-center w-full animate-fade-in">
+          <div className="bg-white rounded-2xl sm:rounded-3xl border border-gray-100 shadow-2xl p-4 sm:p-8 text-center space-y-6 flex flex-col items-center w-full animate-fade-in">
             {/* Warning Alert Ring */}
             <div className="w-20 h-20 bg-amber-50 text-amber-500 border border-amber-100 rounded-full flex items-center justify-center text-4xl shadow-inner animate-pulse select-none">
               ⚠️

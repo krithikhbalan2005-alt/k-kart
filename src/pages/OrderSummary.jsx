@@ -28,12 +28,12 @@ export default function OrderSummary() {
   }, [isLoggedIn, cart.length, navigate]);
 
   // Load address and payment info from LocalStorage
-  const [address, setAddress] = useState(() => {
+  const address = (() => {
     const saved = localStorage.getItem('kkart_checkout_address');
     return saved ? JSON.parse(saved) : null;
-  });
+  })();
 
-  const [paymentMethod, setPaymentMethod] = useState(() => {
+  const paymentMethod = (() => {
     const saved = localStorage.getItem('kkart_checkout_payment') || 'gpay';
     const namesMap = {
       gpay: 'Google Pay (UPI)',
@@ -45,7 +45,7 @@ export default function OrderSummary() {
       cod: 'Cash on Delivery'
     };
     return namesMap[saved] || saved;
-  });
+  })();
 
   // Handle address/payment fallback redirection
   useEffect(() => {
@@ -110,33 +110,33 @@ export default function OrderSummary() {
 
       {/* Checkout Steps Progress Bar */}
       <div className="bg-white border-b border-gray-150 py-4 shadow-sm select-none">
-        <div className="max-w-xl mx-auto flex items-center justify-between px-6">
+        <div className="max-w-xl mx-auto flex items-center justify-between px-4 sm:px-6">
           <div className="flex flex-col items-center">
-            <span className="w-7 h-7 rounded-full bg-gray-150 text-gray-600 text-xs font-bold flex items-center justify-center border border-gray-200">
+            <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-gray-150 text-gray-600 text-[10px] sm:text-xs font-bold flex items-center justify-center border border-gray-200">
               1
             </span>
-            <span className="text-[10px] font-bold text-[#131921] mt-1 uppercase">Address</span>
+            <span className="text-[9px] sm:text-[10px] font-bold text-[#131921] mt-1 uppercase">Address</span>
           </div>
-          <div className="flex-1 h-0.5 bg-gray-200 mx-4"></div>
+          <div className="flex-1 h-0.5 bg-gray-200 mx-2 sm:mx-4"></div>
           <div className="flex flex-col items-center">
-            <span className="w-7 h-7 rounded-full bg-gray-150 text-gray-600 text-xs font-bold flex items-center justify-center border border-gray-200">
+            <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-gray-150 text-gray-600 text-[10px] sm:text-xs font-bold flex items-center justify-center border border-gray-200">
               2
             </span>
-            <span className="text-[10px] font-bold text-[#131921] mt-1 uppercase">Payment</span>
+            <span className="text-[9px] sm:text-[10px] font-bold text-[#131921] mt-1 uppercase">Payment</span>
           </div>
-          <div className="flex-1 h-0.5 bg-gray-200 mx-4"></div>
+          <div className="flex-1 h-0.5 bg-gray-200 mx-2 sm:mx-4"></div>
           <div className="flex flex-col items-center">
-            <span className="w-7 h-7 rounded-full bg-[#131921] text-[#FF9900] text-xs font-black flex items-center justify-center border-2 border-[#FF9900] shadow-md">
+            <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#131921] text-[#FF9900] text-[10px] sm:text-xs font-black flex items-center justify-center border-2 border-[#FF9900] shadow-md">
               3
             </span>
-            <span className="text-[10px] font-black text-gray-900 mt-1 uppercase">Summary</span>
+            <span className="text-[9px] sm:text-[10px] font-black text-gray-900 mt-1 uppercase">Summary</span>
           </div>
         </div>
       </div>
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 md:px-8 py-8">
-        <h2 className="text-2xl md:text-3xl font-black text-gray-900 tracking-tight mb-8">
+      <main className="flex-1 max-w-7xl w-full mx-auto px-4 md:px-8 py-6 sm:py-8">
+        <h2 className="text-2xl md:text-3xl font-black text-gray-900 tracking-tight mb-6 sm:mb-8">
           Review Your Order
         </h2>
 
@@ -146,7 +146,7 @@ export default function OrderSummary() {
           <div className="lg:col-span-8 space-y-6">
             
             {/* Delivery address review */}
-            <div className="bg-white rounded-3xl border border-gray-100 p-6 md:p-8 shadow-xl space-y-3">
+            <div className="bg-white rounded-2xl sm:rounded-3xl border border-gray-100 p-4 sm:p-8 shadow-xl space-y-3">
               <div className="flex items-center justify-between border-b border-gray-100 pb-3">
                 <h4 className="font-extrabold text-sm text-gray-900 uppercase tracking-wider">1. Shipping Address</h4>
                 <button 
@@ -165,7 +165,7 @@ export default function OrderSummary() {
             </div>
 
             {/* Payment review */}
-            <div className="bg-white rounded-3xl border border-gray-100 p-6 md:p-8 shadow-xl space-y-3">
+            <div className="bg-white rounded-2xl sm:rounded-3xl border border-gray-100 p-4 sm:p-8 shadow-xl space-y-3">
               <div className="flex items-center justify-between border-b border-gray-100 pb-3">
                 <h4 className="font-extrabold text-sm text-gray-900 uppercase tracking-wider">2. Payment Method</h4>
                 <button 
@@ -181,7 +181,7 @@ export default function OrderSummary() {
             </div>
 
             {/* Product items review */}
-            <div className="bg-white rounded-3xl border border-gray-100 p-6 md:p-8 shadow-xl space-y-4">
+            <div className="bg-white rounded-2xl sm:rounded-3xl border border-gray-100 p-4 sm:p-8 shadow-xl space-y-4">
               <h4 className="font-extrabold text-sm text-gray-900 uppercase tracking-wider border-b border-gray-100 pb-3">
                 3. Review Items
               </h4>
@@ -199,7 +199,7 @@ export default function OrderSummary() {
                           <p className="text-[10px] text-gray-400 font-medium mt-0.5">Qty: {item.quantity}</p>
                         </div>
                       </div>
-                      <span className="font-mono text-xs font-bold text-gray-900 font-semibold">
+                      <span className="font-mono text-xs font-bold text-gray-900">
                         ₹{(finalPrice * item.quantity).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
                       </span>
                     </div>
@@ -211,7 +211,7 @@ export default function OrderSummary() {
           </div>
 
           {/* Right Column: Pricing Summary */}
-          <div className="lg:col-span-4 bg-white rounded-3xl border border-gray-100 shadow-xl overflow-hidden p-6 md:p-8 space-y-6">
+          <div className="lg:col-span-4 bg-white rounded-2xl sm:rounded-3xl border border-gray-100 shadow-xl overflow-hidden p-4 sm:p-8 space-y-6">
             <h3 className="text-lg font-black text-gray-900 tracking-tight pb-3 border-b border-gray-100">
               Order Summary
             </h3>
