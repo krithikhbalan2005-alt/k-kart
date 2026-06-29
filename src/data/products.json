@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "name": "K-Sound Pro Wireless Headphones",
+    "brand": "KSound",
+    "category": "Electronics",
+    "rating": 4.7,
+    "reviewsCount": 1420,
+    "price": 12999.00,
+    "discount": 15,
+    "deliveryText": "FREE Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Experience audio like never before with K-Sound Pro. Featuring hybrid Active Noise Cancellation (ANC), custom-tuned hi-res audio drivers, and premium memory foam earcups, these headphones deliver stunning clarity and comfort for all-day listening sessions.",
+    "features": [
+      "Hybrid Active Noise Cancellation (up to 38dB)",
+      "Ultra-long battery life: up to 45 hours playtime",
+      "Hi-Res Audio Certified with LDAC support",
+      "Bluetooth 5.2 multipoint dual connection"
+    ],
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 2,
+    "name": "ActiveFit Smartwatch GPS v4",
+    "brand": "ActiveFit",
+    "category": "Electronics",
+    "rating": 4.5,
+    "reviewsCount": 980,
+    "price": 16999.00,
+    "discount": 20,
+    "deliveryText": "FREE Delivery by Wednesday",
+    "stockStatus": "In Stock",
+    "description": "Monitor your fitness goals and stay connected with the ActiveFit Smartwatch GPS. Designed with an always-on AMOLED touchscreen, offline GPS mapping, heart-rate tracking, and smart notifications, it is the perfect companion for active lifestyles.",
+    "features": [
+      "Always-On AMOLED high-definition touchscreen",
+      "Built-in GPS & GLONASS for precise mapping",
+      "24/7 Heart rate, SpO2 & stress monitoring",
+      "Waterproof rating: 5 ATM (up to 50 meters)"
+    ],
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Retro Mechanical Keyboard RGB",
+    "brand": "KeyCraft",
+    "category": "Electronics",
+    "rating": 4.8,
+    "reviewsCount": 650,
+    "price": 6999.00,
+    "discount": 10,
+    "deliveryText": "FREE Delivery tomorrow",
+    "stockStatus": "Only 5 left in stock",
+    "description": "Bring back the tactile feel of retro typing with modern technology. KeyCraft's mechanical keyboard features hot-swappable tactile switches, dynamic RGB backlighting with 18 effects, and a premium aluminum frame for durability and style.",
+    "features": [
+      "Hot-swappable clicky tactile blue switches",
+      "Per-key RGB backlighting with customizable patterns",
+      "Solid aluminum frame build with keycap puller",
+      "Dual connectivity: Type-C wired and Bluetooth 5.0"
+    ],
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 4,
+    "name": "SoundWave Portable Bluetooth Speaker",
+    "brand": "SoundWave",
+    "category": "Electronics",
+    "rating": 4.4,
+    "reviewsCount": 1120,
+    "price": 4999.00,
+    "discount": 25,
+    "deliveryText": "FREE Delivery Sunday",
+    "stockStatus": "In Stock",
+    "description": "Bring the party wherever you go. The SoundWave Portable Speaker delivers 360-degree room-filling stereo sound, rich deep bass, and IPX7 dust and waterproofing, making it the ideal choice for outdoor adventures and pool parties.",
+    "features": [
+      "360-degree rich stereo sound with dual passive radiators",
+      "IPX7 fully waterproof and dustproof body",
+      "Up to 24 hours of continuous playback per charge",
+      "PartySync mode: connect up to 100 speakers together"
+    ],
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Precision Wireless Gaming Mouse",
+    "brand": "KeyCraft",
+    "category": "Electronics",
+    "rating": 4.6,
+    "reviewsCount": 840,
+    "price": 3499.00,
+    "discount": 12,
+    "deliveryText": "FREE Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Achieve ultimate accuracy and precision in gaming. Equipped with a custom 20,000 DPI optical sensor, lightweight ergonomic design, and zero-latency wireless tech, this mouse offers seamless tracking and instantaneous click response.",
+    "features": [
+      "High-precision 20,000 DPI gaming optical sensor",
+      "Latency-free wireless connection + USB-C wired charging",
+      "Lightweight ergonomic shell weighing only 68 grams",
+      "6 programmable macro buttons via software"
+    ],
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Classic Tan Leather Jacket",
+    "brand": "VogueWear",
+    "category": "Fashion",
+    "rating": 4.6,
+    "reviewsCount": 310,
+    "price": 9999.00,
+    "discount": 30,
+    "deliveryText": "FREE Delivery by Wednesday",
+    "stockStatus": "Only 3 left in stock",
+    "description": "Crafted from 100% genuine top-grain lambskin leather, this classic jacket offers timeless style. Features a tailored fit, heavy-duty metal zippers, side-zippered pockets, and a warm inner satin lining suitable for all seasons.",
+    "features": [
+      "100% genuine top-grain lambskin leather",
+      "Heavy-duty metal hardware and rust-proof zippers",
+      "Tailored modern fit with dual inside stash pockets",
+      "Silky soft satin inner lining for max comfort"
+    ],
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Urban Neon Running Sneakers",
+    "brand": "SprintX",
+    "category": "Fashion",
+    "rating": 4.3,
+    "reviewsCount": 540,
+    "price": 4999.00,
+    "discount": 15,
+    "deliveryText": "FREE Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Run with comfort and pop of color. SprintX's Urban Sneakers feature breathable engineered mesh, shock-absorbing responsive foam midsoles, and high-traction rubber outsoles designed to cushion every stride on roads or tracks.",
+    "features": [
+      "Breathable engineered mesh upper for moisture release",
+      "Shock-absorbing responsive cushion midsole tech",
+      "High-grip rubber sole with flex grooved traction patterns",
+      "Lightweight construct with reflective neon highlights"
+    ],
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Aviator Premium Sunglasses",
+    "brand": "VogueWear",
+    "category": "Fashion",
+    "rating": 4.5,
+    "reviewsCount": 220,
+    "price": 2499.00,
+    "discount": 5,
+    "deliveryText": "Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Protect your eyes in style. These aviator sunglasses feature polarized, scratch-resistant lenses providing 100% UV400 protection. The lightweight gold alloy frame features soft silicone nosepads for a comfortable fit.",
+    "features": [
+      "Polarized lenses eliminating glare and reflections",
+      "100% UV400 protection coating against UVA & UVB rays",
+      "Durable gold-plated metal alloy frame construction",
+      "Comes with leather storage case and microfiber cloth"
+    ],
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Adventure Waterproof Backpack",
+    "brand": "Outbound",
+    "category": "Fashion",
+    "rating": 4.7,
+    "reviewsCount": 810,
+    "price": 3999.00,
+    "discount": 20,
+    "deliveryText": "FREE Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Designed for commuters and explorers alike. Made from heavy-duty waterproof nylon, this backpack features a padded 16-inch laptop sleeve, hidden anti-theft back pocket, and comfortable ventilated mesh shoulder straps.",
+    "features": [
+      "Heavy-duty waterproof 1200D nylon material",
+      "Padded compartment holding up to 16-inch laptops",
+      "Secret anti-theft zipped pocket on back panel",
+      "Luggage strap for convenient attachments to rollers"
+    ],
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Distressed Blue Denim Jacket",
+    "brand": "VogueWear",
+    "category": "Fashion",
+    "rating": 4.2,
+    "reviewsCount": 190,
+    "price": 3499.00,
+    "discount": 15,
+    "deliveryText": "FREE Delivery by Wednesday",
+    "stockStatus": "In Stock",
+    "description": "Add a classic rugged feel to your casual outfit. This denim jacket features premium heavy cotton denim with styled distress marks, button-up front, twin chest flap pockets, and adjustable button straps at the waist.",
+    "features": [
+      "Premium heavyweight 100% cotton denim fabric",
+      "Distressed vintage styling with button cuffs",
+      "Dual chest button pockets and dual welt side pockets",
+      "Machine-washable fade-resistant fabric finish"
+    ],
+    "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 11,
+    "name": "Barista Touch Espresso Maker",
+    "brand": "CuisinePlus",
+    "category": "Home & Kitchen",
+    "rating": 4.9,
+    "reviewsCount": 420,
+    "price": 24999.00,
+    "discount": 10,
+    "deliveryText": "FREE Delivery tomorrow",
+    "stockStatus": "Only 2 left in stock",
+    "description": "Brew cafe-quality espresso drinks right from home. Featuring a digital touch screen menu with pre-programmed coffee selections, integrated conical burr grinder, and an automatic steam wand for silky microfoam milk texturing.",
+    "features": [
+      "Intelligent touch screen display for simple setups",
+      "Integrated precision conical burr grinder (30 grind settings)",
+      "Automatic microfoam steam wand texturing milk",
+      "ThermoJet heating system: hot water in 3 seconds"
+    ],
+    "image": "https://images.unsplash.com/photo-1517256064527-09c53b2d0bc6?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 12,
+    "name": "Minimalist Adjustable Desk Lamp",
+    "brand": "LuxDeco",
+    "category": "Home & Kitchen",
+    "rating": 4.4,
+    "reviewsCount": 270,
+    "price": 1999.00,
+    "discount": 15,
+    "deliveryText": "Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Illuminate your desk space cleanly. The LuxDeco LED lamp features 5 color temperatures, step-less brightness adjustments, a flexible dual-axis swivel arm, and a convenient USB charging port on the heavy weighted base.",
+    "features": [
+      "Eye-friendly dimmable LED with 5 color modes",
+      "Touch control bar with brightness memories",
+      "Flexible folding joints and multi-angle swivel head",
+      "Built-in 5V/1A USB port to charge smartphones"
+    ],
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 13,
+    "name": "Insulated Stainless Steel Flask",
+    "brand": "Outbound",
+    "category": "Home & Kitchen",
+    "rating": 4.8,
+    "reviewsCount": 680,
+    "price": 1499.00,
+    "discount": 20,
+    "deliveryText": "Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Keep beverages ice-cold for up to 24 hours or piping hot for 12 hours. Constructed with premium food-grade 18/8 stainless steel, vacuum insulation, and a sweat-proof exterior finish. Fits comfortably in standard cup holders.",
+    "features": [
+      "Double-walled vacuum insulated thermal design",
+      "18/8 food-grade stainless steel, BPA-free plastic lids",
+      "Keeps cold up to 24 hours and hot up to 12 hours",
+      "Powder coat finish offering strong sweat-proof grips"
+    ],
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 14,
+    "name": "Professional Chef Knife Set (6-Piece)",
+    "brand": "CuisinePlus",
+    "category": "Home & Kitchen",
+    "rating": 4.7,
+    "reviewsCount": 350,
+    "price": 7999.00,
+    "discount": 25,
+    "deliveryText": "FREE Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Chop, dice, and slice like a master chef. Made from high-carbon German stainless steel, these knives offer razor-sharp edges and comfortable ergonomically designed bolster handles. Includes a matching solid hardwood block.",
+    "features": [
+      "High-carbon German steel blades for long edge life",
+      "Forged bolster handles providing perfect balances",
+      "Contains Chef's knife, utility, bread, paring, shears",
+      "Includes premium dark pine storage block"
+    ],
+    "image": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 15,
+    "name": "Handcrafted Ceramic Coffee Mug",
+    "brand": "LuxDeco",
+    "category": "Home & Kitchen",
+    "rating": 4.5,
+    "reviewsCount": 140,
+    "price": 999.00,
+    "discount": 0,
+    "deliveryText": "Delivery Friday",
+    "stockStatus": "In Stock",
+    "description": "Each ceramic mug is individually hand-thrown and glazed, creating beautiful organic patterns. Holds up to 16 ounces of your favorite beverage, with thick stoneware walls that retain heat and sit comfortably in hands.",
+    "features": [
+      "Individually hand-thrown stoneware clay ceramic",
+      "Smooth lead-free food-safe glaze finishes",
+      "Microwave and dishwasher friendly materials",
+      "Generous 16 oz fluid capacity and wide loop handle"
+    ],
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 16,
+    "name": "Eco-Friendly Non-Slip Yoga Mat",
+    "brand": "FlexFit",
+    "category": "Sports",
+    "rating": 4.6,
+    "reviewsCount": 490,
+    "price": 1999.00,
+    "discount": 10,
+    "deliveryText": "Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Enjoy a comfortable workout session. Made from non-toxic, eco-friendly TPE foam, this yoga mat features dual-sided non-slip textures, 6mm thick cushioning to protect knees and joints, and comes with a carrying strap.",
+    "features": [
+      "100% non-toxic, eco-friendly TPE foam materials",
+      "6mm thick cushioning padding protecting joints",
+      "Textured dual-sided grip backing stopping sliding",
+      "Includes elastic carrying strap for portable use"
+    ],
+    "image": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 17,
+    "name": "Hex Dumbbell Set (15 lbs Pair)",
+    "brand": "FlexFit",
+    "category": "Sports",
+    "rating": 4.8,
+    "reviewsCount": 720,
+    "price": 4499.00,
+    "discount": 15,
+    "deliveryText": "FREE Delivery Sunday",
+    "stockStatus": "In Stock",
+    "description": "Build strength and muscle definition. These hex dumbbells feature durable rubber-coated heads that protect floors and reduce noise, contoured chrome steel handles with cross-hatched knurling for a secure, non-slip grip.",
+    "features": [
+      "Anti-roll hex head design encased in quality rubber",
+      "Chrome-plated steel handles with cross-knurled grips",
+      "Perfect weight balances for training drills",
+      "Comes as set of two 15-pound dumbbells"
+    ],
+    "image": "https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 18,
+    "name": "Ultralight 2-Person Camping Tent",
+    "brand": "Outbound",
+    "category": "Sports",
+    "rating": 4.5,
+    "reviewsCount": 240,
+    "price": 8999.00,
+    "discount": 20,
+    "deliveryText": "FREE Delivery by Wednesday",
+    "stockStatus": "Only 4 left in stock",
+    "description": "Camp comfortably without carrying extra weight. Outbound's 2-person dome tent features ultralight double-wall nylon, dual storage vestibules, weather-resistant PU rainfly coating, and color-coded aluminum poles for fast 5-minute setup.",
+    "features": [
+      "Water-resistant PU coating with fully taped floor seams",
+      "Double-walled construction with micro-mesh walls",
+      "Color-coded shock corded poles for fast setups",
+      "Ultra-packable design weighing only 3.8 lbs"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 19,
+    "name": "Vibe Band Activity Tracker",
+    "brand": "ActiveFit",
+    "category": "Sports",
+    "rating": 4.2,
+    "reviewsCount": 380,
+    "price": 2999.00,
+    "discount": 30,
+    "deliveryText": "Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Monitor your vitals and activity day and night. Vibe Band tracks steps, distances, calories burned, sleep cycles, and daily stress. Features a slim water-resistant wristband design with a bright OLED color screen and up to 10 days battery.",
+    "features": [
+      "Tracks steps, active minutes, and calorie burns",
+      "Automated sleep quality tracking and smart alarms",
+      "IP68 dust and waterproof sports tracker design",
+      "Up to 10 days of continuous battery life per charge"
+    ],
+    "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 20,
+    "name": "Performance Trail Running Shoes",
+    "brand": "SprintX",
+    "category": "Sports",
+    "rating": 4.6,
+    "reviewsCount": 510,
+    "price": 6999.00,
+    "discount": 18,
+    "deliveryText": "FREE Delivery tomorrow",
+    "stockStatus": "In Stock",
+    "description": "Tackle the toughest trail runs. Built with protective rock plates, durable wrap-around mudguards, highly cushioned EVA foam midsoles, and aggressive rubber lug outsoles that bite into dirt, mud, and gravel with ease.",
+    "features": [
+      "Rugged multi-directional tread lugs for traction",
+      "Flexible forefoot rock plates guarding against stones",
+      "Responsive lightweight compression-molded EVA cushioning",
+      "Durable mesh and TPU upper with speed lacing system"
+    ],
+    "image": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=600&auto=format&fit=crop&q=80"
+  }
+]
